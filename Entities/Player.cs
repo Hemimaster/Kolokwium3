@@ -10,7 +10,7 @@ public class Player
     public int PlayerId { get; set; }
 
     [MaxLength(50)]
-    public string NickName { get; set; } = null!;
+    public string Nickname { get; set; } = null!;
 
     [MaxLength(50)]
     public string Country { get; set; } = null!;
