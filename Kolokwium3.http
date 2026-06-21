@@ -1,0 +1,6 @@
+@Kolokwium3_HostAddress = http://localhost:5272
+
+GET {{Kolokwium3_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
